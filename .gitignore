@@ -1,0 +1,32 @@
+# Xcode
+DerivedData/
+build/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+*.ipa
+*.xcarchive
+*.dSYM
+*.mobileprovision
+*.cer
+*.p12
+
+# Secrets and local runtime
+.env
+.env.*
+!.env.example
+*.log
+*.pid
+*.sqlite
+*.db
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# Large local speech models
+NativeIOS/ZhiXiaCompanion/ZhiXiaCompanion/Resources/Whisper/*.bin
+

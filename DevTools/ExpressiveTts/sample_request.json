@@ -1,0 +1,15 @@
+{
+  "text": "别急，我在这里。你慢慢说，我会认真听完。",
+  "voice": "xiaolian_default",
+  "emotion": "comforting",
+  "emotionState": "Spoiled",
+  "emotionIntensity": 0.78,
+  "voiceStyle": "soft_slow",
+  "stylePrompt": "语气轻柔、稍慢，像贴近安慰，停顿自然，不要播音腔。",
+  "speed": 0.88,
+  "volume": 1,
+  "outputGainDecibels": 10,
+  "motion": "lean_in_soft",
+  "face": "worried_soft",
+  "gaze": "look_at_user"
+}

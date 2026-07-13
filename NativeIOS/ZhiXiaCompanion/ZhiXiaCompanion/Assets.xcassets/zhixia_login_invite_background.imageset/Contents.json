@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "zhixia_login_invite_background.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

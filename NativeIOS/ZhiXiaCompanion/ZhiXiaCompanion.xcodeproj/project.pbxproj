@@ -1,0 +1,502 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* ZhiXiaCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* ZhiXiaCompanionApp.swift */; };
+		A10000000000000000000002 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* Models.swift */; };
+		A10000000000000000000003 /* CompanionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* CompanionStore.swift */; };
+		A10000000000000000000004 /* MiniMaxChatService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* MiniMaxChatService.swift */; };
+		A10000000000000000000005 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* RootView.swift */; };
+		A10000000000000000000006 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* OnboardingView.swift */; };
+		A10000000000000000000007 /* MainMessengerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* MainMessengerView.swift */; };
+		A10000000000000000000008 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* ChatView.swift */; };
+		A10000000000000000000009 /* MessageViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* MessageViews.swift */; };
+		A1000000000000000000000A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* Assets.xcassets */; };
+		A1000000000000000000000B /* CallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* CallView.swift */; };
+		A1000000000000000000000C /* SpeechTextSanitizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* SpeechTextSanitizer.swift */; };
+		A1000000000000000000000D /* WhisperSpeechRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000F /* WhisperSpeechRecognizer.swift */; };
+		A1000000000000000000000E /* CallSessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* CallSessionController.swift */; };
+		A1000000000000000000000F /* WhisperBridge.mm in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* WhisperBridge.mm */; };
+		A1000000000000000000001A /* AnimatedZhiXiaPortrait.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001E /* AnimatedZhiXiaPortrait.swift */; };
+		A1000000000000000000001B /* ProactiveMessagingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001F /* ProactiveMessagingService.swift */; };
+		A1000000000000000000001C /* IntroAlbumView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000020 /* IntroAlbumView.swift */; };
+		A1000000000000000000001D /* VideoCallSessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000021 /* VideoCallSessionController.swift */; };
+		A1000000000000000000001E /* VideoCallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000022 /* VideoCallView.swift */; };
+		A1000000000000000000001F /* zhixia_video_sofa_blink_loop.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000023 /* zhixia_video_sofa_blink_loop.mp4 */; };
+		A10000000000000000000020 /* DeepQuestionPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000024 /* DeepQuestionPolicy.swift */; };
+		A10000000000000000000021 /* zhixia_video_sofa_shy_once.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000025 /* zhixia_video_sofa_shy_once.mp4 */; };
+		A10000000000000000000022 /* LaunchIntroVideoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000026 /* LaunchIntroVideoView.swift */; };
+		A10000000000000000000023 /* PhoneLoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000027 /* PhoneLoginView.swift */; };
+		A10000000000000000000024 /* zhixia_first_launch_intro.mov in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000028 /* zhixia_first_launch_intro.mov */; };
+		A10000000000000000000025 /* zhixia_video_sofa_happy_once.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000029 /* zhixia_video_sofa_happy_once.mp4 */; };
+		A10000000000000000000026 /* zhixia_video_sofa_worried_once.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000002A /* zhixia_video_sofa_worried_once.mp4 */; };
+		A10000000000000000000027 /* zhixia_video_sofa_pout_once.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000002B /* zhixia_video_sofa_pout_once.mp4 */; };
+		A10000000000000000000028 /* zhixia_video_sofa_loving_once.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000002C /* zhixia_video_sofa_loving_once.mp4 */; };
+		A10000000000000000000016 /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001A /* Accelerate.framework */; };
+		A10000000000000000000017 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001B /* Metal.framework */; };
+		A10000000000000000000019 /* whisper.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001D /* whisper.xcframework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* ZhiXiaCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZhiXiaCompanionApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* CompanionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionStore.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* MiniMaxChatService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniMaxChatService.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* MainMessengerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMessengerView.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* MessageViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageViews.swift; sourceTree = "<group>"; };
+		A2000000000000000000000A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A2000000000000000000000B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A2000000000000000000000C /* ZhiXiaCompanion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ZhiXiaCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000000000000000000000D /* CallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallView.swift; sourceTree = "<group>"; };
+		A2000000000000000000000E /* SpeechTextSanitizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechTextSanitizer.swift; sourceTree = "<group>"; };
+		A2000000000000000000000F /* WhisperSpeechRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhisperSpeechRecognizer.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* CallSessionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallSessionController.swift; sourceTree = "<group>"; };
+		A20000000000000000000011 /* WhisperBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WhisperBridge.h; sourceTree = "<group>"; };
+		A20000000000000000000012 /* WhisperBridge.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = WhisperBridge.mm; sourceTree = "<group>"; };
+		A20000000000000000000013 /* ZhiXiaCompanion-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ZhiXiaCompanion-Bridging-Header.h"; sourceTree = "<group>"; };
+		A2000000000000000000001A /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
+		A2000000000000000000001B /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		A2000000000000000000001D /* whisper.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = Frameworks/whisper.xcframework; sourceTree = "<group>"; };
+		A2000000000000000000001E /* AnimatedZhiXiaPortrait.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimatedZhiXiaPortrait.swift; sourceTree = "<group>"; };
+		A2000000000000000000001F /* ProactiveMessagingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProactiveMessagingService.swift; sourceTree = "<group>"; };
+		A20000000000000000000020 /* IntroAlbumView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroAlbumView.swift; sourceTree = "<group>"; };
+		A20000000000000000000021 /* VideoCallSessionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoCallSessionController.swift; sourceTree = "<group>"; };
+		A20000000000000000000022 /* VideoCallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoCallView.swift; sourceTree = "<group>"; };
+		A20000000000000000000023 /* zhixia_video_sofa_blink_loop.mp4 */ = {isa = PBXFileReference; lastKnownFileType = video.mp4; path = Resources/VideoCall/zhixia_video_sofa_blink_loop.mp4; sourceTree = "<group>"; };
+		A20000000000000000000024 /* DeepQuestionPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepQuestionPolicy.swift; sourceTree = "<group>"; };
+		A20000000000000000000025 /* zhixia_video_sofa_shy_once.mp4 */ = {isa = PBXFileReference; lastKnownFileType = video.mp4; path = Resources/VideoCall/zhixia_video_sofa_shy_once.mp4; sourceTree = "<group>"; };
+		A20000000000000000000026 /* LaunchIntroVideoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchIntroVideoView.swift; sourceTree = "<group>"; };
+		A20000000000000000000027 /* PhoneLoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneLoginView.swift; sourceTree = "<group>"; };
+		A20000000000000000000028 /* zhixia_first_launch_intro.mov */ = {isa = PBXFileReference; lastKnownFileType = video.quicktime; path = Resources/VideoCall/zhixia_first_launch_intro.mov; sourceTree = "<group>"; };
+		A20000000000000000000029 /* zhixia_video_sofa_happy_once.mp4 */ = {isa = PBXFileReference; lastKnownFileType = video.mp4; path = Resources/VideoCall/zhixia_video_sofa_happy_once.mp4; sourceTree = "<group>"; };
+		A2000000000000000000002A /* zhixia_video_sofa_worried_once.mp4 */ = {isa = PBXFileReference; lastKnownFileType = video.mp4; path = Resources/VideoCall/zhixia_video_sofa_worried_once.mp4; sourceTree = "<group>"; };
+		A2000000000000000000002B /* zhixia_video_sofa_pout_once.mp4 */ = {isa = PBXFileReference; lastKnownFileType = video.mp4; path = Resources/VideoCall/zhixia_video_sofa_pout_once.mp4; sourceTree = "<group>"; };
+		A2000000000000000000002C /* zhixia_video_sofa_loving_once.mp4 */ = {isa = PBXFileReference; lastKnownFileType = video.mp4; path = Resources/VideoCall/zhixia_video_sofa_loving_once.mp4; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000019 /* whisper.xcframework in Frameworks */,
+				A10000000000000000000016 /* Accelerate.framework in Frameworks */,
+				A10000000000000000000017 /* Metal.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000002 /* ZhiXiaCompanion */,
+				A40000000000000000000006 /* Whisper */,
+				A40000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000000000000000000002 /* ZhiXiaCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000003 /* Sources */,
+				A40000000000000000000004 /* Views */,
+				A2000000000000000000000A /* Assets.xcassets */,
+				A20000000000000000000023 /* zhixia_video_sofa_blink_loop.mp4 */,
+				A20000000000000000000025 /* zhixia_video_sofa_shy_once.mp4 */,
+				A20000000000000000000029 /* zhixia_video_sofa_happy_once.mp4 */,
+				A2000000000000000000002A /* zhixia_video_sofa_worried_once.mp4 */,
+				A2000000000000000000002B /* zhixia_video_sofa_pout_once.mp4 */,
+				A2000000000000000000002C /* zhixia_video_sofa_loving_once.mp4 */,
+				A20000000000000000000028 /* zhixia_first_launch_intro.mov */,
+				A2000000000000000000000B /* Info.plist */,
+			);
+			path = ZhiXiaCompanion;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000003 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* ZhiXiaCompanionApp.swift */,
+				A20000000000000000000002 /* Models.swift */,
+				A20000000000000000000003 /* CompanionStore.swift */,
+				A20000000000000000000004 /* MiniMaxChatService.swift */,
+				A20000000000000000000024 /* DeepQuestionPolicy.swift */,
+				A2000000000000000000001F /* ProactiveMessagingService.swift */,
+				A2000000000000000000000E /* SpeechTextSanitizer.swift */,
+				A2000000000000000000000F /* WhisperSpeechRecognizer.swift */,
+				A20000000000000000000010 /* CallSessionController.swift */,
+				A20000000000000000000021 /* VideoCallSessionController.swift */,
+				A20000000000000000000011 /* WhisperBridge.h */,
+				A20000000000000000000012 /* WhisperBridge.mm */,
+				A20000000000000000000013 /* ZhiXiaCompanion-Bridging-Header.h */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000004 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000005 /* RootView.swift */,
+				A20000000000000000000026 /* LaunchIntroVideoView.swift */,
+				A20000000000000000000027 /* PhoneLoginView.swift */,
+				A20000000000000000000006 /* OnboardingView.swift */,
+				A20000000000000000000020 /* IntroAlbumView.swift */,
+				A20000000000000000000007 /* MainMessengerView.swift */,
+				A20000000000000000000008 /* ChatView.swift */,
+				A2000000000000000000000D /* CallView.swift */,
+				A20000000000000000000022 /* VideoCallView.swift */,
+				A2000000000000000000001E /* AnimatedZhiXiaPortrait.swift */,
+				A20000000000000000000009 /* MessageViews.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000C /* ZhiXiaCompanion.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000006 /* Whisper */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000001D /* whisper.xcframework */,
+				A2000000000000000000001A /* Accelerate.framework */,
+				A2000000000000000000001B /* Metal.framework */,
+			);
+			name = Whisper;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* ZhiXiaCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000000000000000000002 /* Build configuration list for PBXNativeTarget "ZhiXiaCompanion" */;
+			buildPhases = (
+				A60000000000000000000001 /* Sources */,
+				A30000000000000000000001 /* Frameworks */,
+				A70000000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZhiXiaCompanion;
+			productName = ZhiXiaCompanion;
+			productReference = A2000000000000000000000C /* ZhiXiaCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A80000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					A50000000000000000000001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = A90000000000000000000001 /* Build configuration list for PBXProject "ZhiXiaCompanion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = A40000000000000000000001;
+			productRefGroup = A40000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* ZhiXiaCompanion */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A70000000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000000A /* Assets.xcassets in Resources */,
+				A1000000000000000000001F /* zhixia_video_sofa_blink_loop.mp4 in Resources */,
+				A10000000000000000000021 /* zhixia_video_sofa_shy_once.mp4 in Resources */,
+				A10000000000000000000025 /* zhixia_video_sofa_happy_once.mp4 in Resources */,
+				A10000000000000000000026 /* zhixia_video_sofa_worried_once.mp4 in Resources */,
+				A10000000000000000000027 /* zhixia_video_sofa_pout_once.mp4 in Resources */,
+				A10000000000000000000028 /* zhixia_video_sofa_loving_once.mp4 in Resources */,
+				A10000000000000000000024 /* zhixia_first_launch_intro.mov in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A60000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* ZhiXiaCompanionApp.swift in Sources */,
+				A10000000000000000000002 /* Models.swift in Sources */,
+				A10000000000000000000003 /* CompanionStore.swift in Sources */,
+				A10000000000000000000004 /* MiniMaxChatService.swift in Sources */,
+				A10000000000000000000005 /* RootView.swift in Sources */,
+				A10000000000000000000022 /* LaunchIntroVideoView.swift in Sources */,
+				A10000000000000000000023 /* PhoneLoginView.swift in Sources */,
+				A10000000000000000000006 /* OnboardingView.swift in Sources */,
+				A10000000000000000000007 /* MainMessengerView.swift in Sources */,
+				A10000000000000000000008 /* ChatView.swift in Sources */,
+				A1000000000000000000000B /* CallView.swift in Sources */,
+				A1000000000000000000001A /* AnimatedZhiXiaPortrait.swift in Sources */,
+				A1000000000000000000001C /* IntroAlbumView.swift in Sources */,
+				A10000000000000000000009 /* MessageViews.swift in Sources */,
+				A1000000000000000000001B /* ProactiveMessagingService.swift in Sources */,
+				A1000000000000000000001D /* VideoCallSessionController.swift in Sources */,
+				A1000000000000000000001E /* VideoCallView.swift in Sources */,
+				A10000000000000000000020 /* DeepQuestionPolicy.swift in Sources */,
+				A1000000000000000000000C /* SpeechTextSanitizer.swift in Sources */,
+				A1000000000000000000000D /* WhisperSpeechRecognizer.swift in Sources */,
+				A1000000000000000000000E /* CallSessionController.swift in Sources */,
+				A1000000000000000000000F /* WhisperBridge.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+				buildSettings = {
+					ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+					ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+					CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 9;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/ZhiXiaCompanion/Frameworks/whisper-headers",
+				);
+				INFOPLIST_FILE = ZhiXiaCompanion/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "知夏";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zhixia;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "ZhiXiaCompanion/Sources/ZhiXiaCompanion-Bridging-Header.h";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+				buildSettings = {
+					ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+					ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+					CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 9;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/ZhiXiaCompanion/Frameworks/whisper-headers",
+				);
+				INFOPLIST_FILE = ZhiXiaCompanion/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "知夏";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zhixia;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "ZhiXiaCompanion/Sources/ZhiXiaCompanion-Bridging-Header.h";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A90000000000000000000001 /* Build configuration list for PBXProject "ZhiXiaCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000001 /* Debug */,
+				AA0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000000000000000000002 /* Build configuration list for PBXNativeTarget "ZhiXiaCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000003 /* Debug */,
+				AA0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A80000000000000000000001 /* Project object */;
+}
